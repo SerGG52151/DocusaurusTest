@@ -17,12 +17,13 @@ const config: Config = {
   url: 'https://your-docusaurus-site.example.com',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/',
+  baseUrl: 'https://SerGG52151.github.io/DocusaurusTest/',
 
   // GitHub pages deployment config.
-  // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'facebook', // Usually your GitHub org/user name.
-  projectName: 'docusaurus', // Usually your repo name.
+  // If you aren't using GitHub pages, you D', // Usudon't need these.
+  organizationName: 'SerGG52151', // Usually your GitHub org/user name.
+  projectName: 'DocusaurusTest', // Usually your repo name.
+  trailingSlash: false,
 
   onBrokenLinks: 'throw',
 
