@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkbot_v3_t_c_3005_b=self.webpackChunkbot_v3_t_c_3005_b||[]).push([["3220"],{1912(t){t.exports=JSON.parse('{"blogBasePath":"/https://SerGG52151.github.io/DocusaurusTest/blog","blogTitle":"Blog","authorsListPath":"/https://SerGG52151.github.io/DocusaurusTest/blog/authors"}')}}]);

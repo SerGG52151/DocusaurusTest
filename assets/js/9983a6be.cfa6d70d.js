@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkbot_v3_t_c_3005_b=self.webpackChunkbot_v3_t_c_3005_b||[]).push([["5529"],{4653(t){t.exports=JSON.parse('{"metadata":{"permalink":"/https://SerGG52151.github.io/DocusaurusTest/blog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":4,"blogDescription":"Blog","blogTitle":"Blog"}}')}}]);
